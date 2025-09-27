@@ -1,0 +1,527 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".PetInfoFragment">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="702dp"
+        android:fillViewport="true"
+        tools:layout_editor_absoluteX="1dp"
+        tools:layout_editor_absoluteY="1dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:context=".PetInformationPage">
+
+            <ImageView
+                android:id="@+id/whitebgpetinfo"
+                android:layout_width="0dp"
+                android:layout_height="1227dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="1.0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.0"
+                app:srcCompat="@drawable/whitebglong__4_" />
+
+            <ImageView
+                android:id="@+id/thankyou"
+                android:layout_width="190dp"
+                android:layout_height="38dp"
+                android:layout_marginStart="9dp"
+                android:layout_marginBottom="30dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/fb"
+                app:layout_constraintHorizontal_bias="0.64"
+                app:layout_constraintStart_toStartOf="parent"
+                app:srcCompat="@drawable/thankyou_blue" />
+
+            <Button
+                android:id="@+id/fb"
+                android:layout_width="30dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="12dp"
+                android:layout_marginBottom="30dp"
+                android:backgroundTint="#2F3D7E"
+                app:icon="@drawable/facebook"
+                app:iconGravity="top"
+                app:iconTint="#FFFFFF"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/ig" />
+
+            <Button
+                android:id="@+id/ig"
+                android:layout_width="30dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="12dp"
+                android:layout_marginBottom="30dp"
+                android:backgroundTint="#2F3D7E"
+                app:icon="@drawable/instagram"
+                app:iconGravity="top"
+                app:iconTint="#FFFFFF"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/gmail" />
+
+            <Button
+                android:id="@+id/gmail"
+                android:layout_width="30dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="12dp"
+                android:layout_marginBottom="30dp"
+                android:backgroundTint="#2F3D7E"
+                app:icon="@drawable/gmail"
+                app:iconGravity="top"
+                app:iconTint="#FFFFFF"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/twt" />
+
+            <Button
+                android:id="@+id/twt"
+                android:layout_width="30dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginBottom="30dp"
+                android:backgroundTint="#2F3D7E"
+                app:icon="@drawable/twitter"
+                app:iconGravity="top"
+                app:iconTint="#FFFFFF"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <ImageView
+                android:id="@+id/rectangle16"
+                android:layout_width="380dp"
+                android:layout_height="180dp"
+                android:layout_marginBottom="76dp"
+                app:layout_constraintBottom_toBottomOf="@+id/whitebgpetinfo"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.482"
+                app:layout_constraintStart_toStartOf="parent"
+                app:srcCompat="@drawable/rectangle_7" />
+
+            <TextView
+                android:id="@+id/kapon1"
+                android:layout_width="300dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/poppins"
+                android:justificationMode="inter_word"
+                android:text="Explore the benefits and considerations of spaying and neutering your pets. Understand the surgical procedures and the role of these practices in population control and behavioral management."
+                android:textColor="#000000"
+                android:textSize="10dp"
+                app:layout_constraintEnd_toEndOf="@+id/rectangle16"
+                app:layout_constraintHorizontal_bias="0.475"
+                app:layout_constraintStart_toStartOf="@+id/rectangle16"
+                app:layout_constraintTop_toBottomOf="@+id/kapon" />
+
+            <TextView
+                android:id="@+id/kapon"
+                android:layout_width="300dp"
+                android:layout_height="20dp"
+                android:layout_marginTop="36dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Spaying and Neutering."
+                android:textColor="#000000"
+                android:textSize="14dp"
+                app:layout_constraintEnd_toEndOf="@+id/rectangle16"
+                app:layout_constraintHorizontal_bias="0.475"
+                app:layout_constraintStart_toStartOf="@+id/rectangle16"
+                app:layout_constraintTop_toTopOf="@+id/rectangle16" />
+
+            <ImageView
+                android:id="@+id/imageView40"
+                android:layout_width="393dp"
+                android:layout_height="148dp"
+                android:layout_marginBottom="20dp"
+                app:layout_constraintBottom_toTopOf="@+id/rectangle16"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:srcCompat="@drawable/blueblackpaw" />
+
+            <ImageView
+                android:id="@+id/rectangle15"
+                android:layout_width="190dp"
+                android:layout_height="190dp"
+                app:layout_constraintBottom_toTopOf="@+id/rectangle16"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:srcCompat="@drawable/rectangle_8" />
+
+            <TextView
+                android:id="@+id/vacc1"
+                android:layout_width="136dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:fontFamily="@font/poppins"
+                android:justificationMode="inter_word"
+                android:text="Explore the realm of pet vaccinations in protecting your pets from avoidable illnesses through immunization."
+                android:textColor="#000000"
+                android:textSize="9dp"
+                app:layout_constraintEnd_toEndOf="@+id/rectangle15"
+                app:layout_constraintStart_toStartOf="@+id/rectangle15"
+                app:layout_constraintTop_toBottomOf="@+id/vacc" />
+
+            <TextView
+                android:id="@+id/vacc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Vaccine."
+                android:textColor="#000000"
+                android:textSize="14dp"
+                app:layout_constraintEnd_toEndOf="@+id/rectangle15"
+                app:layout_constraintHorizontal_bias="0.21"
+                app:layout_constraintStart_toStartOf="@+id/rectangle15"
+                app:layout_constraintTop_toTopOf="@+id/rectangle15" />
+
+            <ImageView
+                android:id="@+id/rectangle13"
+                android:layout_width="190dp"
+                android:layout_height="190dp"
+                android:layout_marginTop="4dp"
+                android:layout_marginEnd="8dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/rectangle12"
+                app:srcCompat="@drawable/rectangle_8" />
+
+            <ImageView
+                android:id="@+id/rectangle14"
+                android:layout_width="190dp"
+                android:layout_height="190dp"
+                android:layout_marginTop="4dp"
+                android:layout_marginEnd="-5dp"
+                app:layout_constraintEnd_toStartOf="@+id/rectangle13"
+                app:layout_constraintHorizontal_bias="1.0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/rectangle12"
+                app:srcCompat="@drawable/rectangle_8" />
+
+            <TextView
+                android:id="@+id/dis1"
+                android:layout_width="136dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:fontFamily="@font/poppins"
+                android:justificationMode="inter_word"
+                android:text="Gain insights into illnesses such as fleas, ticks, and common infections, allowing you to recognize and address health issues promptly."
+                android:textColor="#000000"
+                android:textSize="9dp"
+                app:layout_constraintEnd_toStartOf="@+id/rectangle13"
+                app:layout_constraintHorizontal_bias="0.518"
+                app:layout_constraintStart_toStartOf="@+id/rectangle14"
+                app:layout_constraintTop_toBottomOf="@+id/dis" />
+
+            <TextView
+                android:id="@+id/dis"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Basic Diseases."
+                android:textColor="#000000"
+                android:textSize="14dp"
+                app:layout_constraintEnd_toStartOf="@+id/rectangle13"
+                app:layout_constraintHorizontal_bias="0.345"
+                app:layout_constraintStart_toStartOf="@+id/rectangle14"
+                app:layout_constraintTop_toTopOf="@+id/rectangle14" />
+
+            <TextView
+                android:id="@+id/aid1"
+                android:layout_width="136dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:fontFamily="@font/poppins"
+                android:justificationMode="inter_word"
+                android:text="Learn how to assemble a comprehensive first aid kit and acquire skills to handle common pet injuries and ailments."
+                android:textColor="#000000"
+                android:textSize="9dp"
+                app:layout_constraintEnd_toEndOf="@+id/rectangle13"
+                app:layout_constraintHorizontal_bias="0.462"
+                app:layout_constraintStart_toStartOf="@+id/rectangle13"
+                app:layout_constraintTop_toBottomOf="@+id/aid" />
+
+            <TextView
+                android:id="@+id/aid"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="First Aid Kit."
+                android:textColor="#000000"
+                android:textSize="14dp"
+                app:layout_constraintEnd_toEndOf="@+id/rectangle13"
+                app:layout_constraintHorizontal_bias="0.252"
+                app:layout_constraintStart_toStartOf="@+id/rectangle13"
+                app:layout_constraintTop_toTopOf="@+id/rectangle13" />
+
+            <ImageView
+                android:id="@+id/rectangle12"
+                android:layout_width="380dp"
+                android:layout_height="180dp"
+                android:layout_marginTop="12dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.482"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/bluecatposter"
+                app:srcCompat="@drawable/rectangle_7" />
+
+            <TextView
+                android:id="@+id/groom1"
+                android:layout_width="300dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="@font/poppins"
+                android:justificationMode="inter_word"
+                android:text="Master the art of pet grooming, from brushing and bathing to nail clipping and ear cleaning. Explore grooming techniques tailored to different breeds and coat types to keep your furry friends looking their best."
+                android:textColor="#000000"
+                android:textSize="10dp"
+                app:layout_constraintEnd_toEndOf="@+id/rectangle12"
+                app:layout_constraintStart_toStartOf="@+id/rectangle12"
+                app:layout_constraintTop_toBottomOf="@+id/groom" />
+
+            <TextView
+                android:id="@+id/groom"
+                android:layout_width="300dp"
+                android:layout_height="20dp"
+                android:layout_marginTop="40dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Grooming."
+                android:textColor="#000000"
+                android:textSize="14dp"
+                app:layout_constraintEnd_toEndOf="@+id/rectangle12"
+                app:layout_constraintStart_toStartOf="@+id/rectangle12"
+                app:layout_constraintTop_toTopOf="@+id/rectangle12" />
+
+            <ImageView
+                android:id="@+id/rectangle9"
+                android:layout_width="190dp"
+                android:layout_height="190dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginEnd="12dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/beigedogposter"
+                app:srcCompat="@drawable/rectangle_8" />
+
+            <TextView
+                android:id="@+id/toavoid"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="36dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Foods to Avoid."
+                android:textColor="#000000"
+                android:textSize="14dp"
+                app:layout_constraintEnd_toEndOf="@+id/rectangle9"
+                app:layout_constraintHorizontal_bias="0.317"
+                app:layout_constraintStart_toStartOf="@+id/rectangle9"
+                app:layout_constraintTop_toTopOf="@+id/rectangle9" />
+
+            <TextView
+                android:id="@+id/toavoid1"
+                android:layout_width="136dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:fontFamily="@font/poppins"
+                android:justificationMode="inter_word"
+                android:text="Delve into the dangerous foods that can harm your pets and understand why certain ingredients should be avoided."
+                android:textColor="#000000"
+                android:textSize="9dp"
+                app:layout_constraintEnd_toEndOf="@+id/rectangle9"
+                app:layout_constraintStart_toStartOf="@+id/rectangle9"
+                app:layout_constraintTop_toBottomOf="@+id/toavoid" />
+
+            <ImageView
+                android:id="@+id/rectangle8"
+                android:layout_width="190dp"
+                android:layout_height="190dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="-6dp"
+                app:layout_constraintEnd_toStartOf="@+id/beigedogposter"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/introtxt"
+                app:srcCompat="@drawable/rectangle_8" />
+
+            <TextView
+                android:id="@+id/toeat1"
+                android:layout_width="136dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:fontFamily="@font/poppins"
+                android:justificationMode="inter_word"
+                android:text="Learn about the nutritional needs of your pets and discover the best foods to keep them healthy and happy."
+                android:textColor="#000000"
+                android:textSize="9dp"
+                app:layout_constraintEnd_toEndOf="@+id/rectangle8"
+                app:layout_constraintHorizontal_bias="0.537"
+                app:layout_constraintStart_toStartOf="@+id/rectangle8"
+                app:layout_constraintTop_toBottomOf="@+id/toeat" />
+
+            <TextView
+                android:id="@+id/toeat"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Foods to Eat."
+                android:textColor="#000000"
+                android:textSize="14dp"
+                app:layout_constraintEnd_toEndOf="@+id/rectangle8"
+                app:layout_constraintHorizontal_bias="0.287"
+                app:layout_constraintStart_toStartOf="@+id/rectangle8"
+                app:layout_constraintTop_toTopOf="@+id/rectangle8" />
+
+            <TextView
+                android:id="@+id/introtxt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Learn more about your furry friends."
+                android:textColor="#000000"
+                android:textSize="18dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.509"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/whitebgpetinfo" />
+
+            <ImageView
+                android:id="@+id/beigedogposter"
+                android:layout_width="150dp"
+                android:layout_height="148dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginEnd="28dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/introtxt"
+                app:srcCompat="@drawable/qt" />
+
+            <ImageView
+                android:id="@+id/bluecatposter"
+                android:layout_width="150dp"
+                android:layout_height="141dp"
+                android:layout_marginStart="28dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="13dp"
+                app:layout_constraintEnd_toStartOf="@+id/rectangle9"
+                app:layout_constraintHorizontal_bias="1.0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/rectangle8"
+                app:srcCompat="@drawable/qt__2_" />
+
+            <Button
+                android:id="@+id/toeatbtn"
+                android:layout_width="75dp"
+                android:layout_height="33dp"
+                android:layout_marginBottom="28dp"
+                android:backgroundTint="#EE6B25"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Read"
+                android:textColor="#FFFFFF"
+                android:textSize="10sp"
+                app:layout_constraintBottom_toBottomOf="@+id/rectangle8"
+                app:layout_constraintEnd_toEndOf="@+id/rectangle8"
+                app:layout_constraintHorizontal_bias="0.782"
+                app:layout_constraintStart_toStartOf="@+id/rectangle8" />
+
+            <Button
+                android:id="@+id/toavoidbtn"
+                android:layout_width="75dp"
+                android:layout_height="33dp"
+                android:layout_marginBottom="32dp"
+                android:backgroundTint="#294086"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Read"
+                android:textColor="#FFFFFF"
+                android:textSize="10sp"
+                app:layout_constraintBottom_toBottomOf="@+id/rectangle9"
+                app:layout_constraintEnd_toEndOf="@+id/rectangle9"
+                app:layout_constraintHorizontal_bias="0.765"
+                app:layout_constraintStart_toStartOf="@+id/rectangle9" />
+
+            <Button
+                android:id="@+id/groombtn"
+                android:layout_width="75dp"
+                android:layout_height="33dp"
+                android:layout_marginBottom="28dp"
+                android:backgroundTint="#EE6B25"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Read"
+                android:textColor="#FFFFFF"
+                android:textSize="10sp"
+                app:layout_constraintBottom_toBottomOf="@+id/rectangle12"
+                app:layout_constraintEnd_toEndOf="@+id/rectangle12"
+                app:layout_constraintHorizontal_bias="0.872"
+                app:layout_constraintStart_toStartOf="@+id/rectangle12" />
+
+            <Button
+                android:id="@+id/disbtn"
+                android:layout_width="75dp"
+                android:layout_height="33dp"
+                android:layout_marginBottom="28dp"
+                android:backgroundTint="#294086"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Read"
+                android:textColor="#FFFFFF"
+                android:textSize="10sp"
+                app:layout_constraintBottom_toBottomOf="@+id/rectangle14"
+                app:layout_constraintEnd_toStartOf="@+id/rectangle13"
+                app:layout_constraintHorizontal_bias="0.773"
+                app:layout_constraintStart_toStartOf="@+id/rectangle14" />
+
+            <Button
+                android:id="@+id/aidbtn"
+                android:layout_width="75dp"
+                android:layout_height="33dp"
+                android:layout_marginBottom="28dp"
+                android:backgroundTint="#294086"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Read"
+                android:textColor="#FFFFFF"
+                android:textSize="10sp"
+                app:layout_constraintBottom_toBottomOf="@+id/rectangle13"
+                app:layout_constraintEnd_toEndOf="@+id/rectangle13"
+                app:layout_constraintHorizontal_bias="0.747"
+                app:layout_constraintStart_toStartOf="@+id/rectangle13" />
+
+            <Button
+                android:id="@+id/vaccbtn"
+                android:layout_width="75dp"
+                android:layout_height="33dp"
+                android:layout_marginBottom="28dp"
+                android:backgroundTint="#EE6B25"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Read"
+                android:textColor="#FFFFFF"
+                android:textSize="10sp"
+                app:layout_constraintBottom_toTopOf="@+id/rectangle16"
+                app:layout_constraintEnd_toEndOf="@+id/rectangle15"
+                app:layout_constraintHorizontal_bias="0.765"
+                app:layout_constraintStart_toStartOf="@+id/rectangle15" />
+
+            <Button
+                android:id="@+id/kaponbtn"
+                android:layout_width="75dp"
+                android:layout_height="33dp"
+                android:layout_marginBottom="23dp"
+                android:backgroundTint="#294086"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Read"
+                android:textColor="#FFFFFF"
+                android:textSize="10sp"
+                app:layout_constraintBottom_toBottomOf="@+id/rectangle16"
+                app:layout_constraintEnd_toEndOf="@+id/rectangle16"
+                app:layout_constraintHorizontal_bias="0.855"
+                app:layout_constraintStart_toStartOf="@+id/rectangle16" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </ScrollView>
+</FrameLayout>

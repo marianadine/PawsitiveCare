@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="807dp"
+    android:fillViewport="true"
+    tools:layout_editor_absoluteX="1dp"
+    tools:layout_editor_absoluteY="1dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".SpayingAndNeuteringPage">
+
+        <ImageView
+            android:id="@+id/imageView28"
+            android:layout_width="0dp"
+            android:layout_height="1077dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@color/white" />
+
+        <ImageView
+            android:id="@+id/imageView29"
+            android:layout_width="340dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="25dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.491"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewcost"
+            app:srcCompat="@drawable/rectangle_27" />
+
+        <TextView
+            android:id="@+id/textView16"
+            android:layout_width="310dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/poppins"
+            android:justificationMode="inter_word"
+            android:text="It's essential to consult with your veterinarian to determine the appropriate time for spaying or neutering based on your pet's age, breed, and overall health. The decision to spay or neuter should be made in consultation with your veterinarian, taking into account the individual needs and circumstances."
+            android:textColor="#FFFFFF"
+            android:textSize="10dp"
+            app:layout_constraintBottom_toBottomOf="@+id/imageView29"
+            app:layout_constraintEnd_toEndOf="@+id/imageView29"
+            app:layout_constraintStart_toStartOf="@+id/imageView29"
+            app:layout_constraintTop_toTopOf="@+id/imageView29" />
+
+        <TextView
+            android:id="@+id/textViewcost"
+            android:layout_width="177dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/poppins"
+            android:justificationMode="inter_word"
+            android:text="Spaying and neutering can result in long-term cost savings for pet owners by preventing potential health issues and avoiding the financial burden associated with caring for a larger number of pets."
+            android:textColor="#000000"
+            android:textSize="10dp"
+            app:layout_constraintEnd_toStartOf="@+id/imageView34"
+            app:layout_constraintHorizontal_bias="0.444"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewcostmain" />
+
+        <TextView
+            android:id="@+id/textViewcostmain"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="20dp"
+            android:fontFamily="@font/poppins_bold"
+            android:text="Cost Savings."
+            android:textColor="#F06C21"
+            android:textSize="15dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imageView33" />
+
+        <TextView
+            android:id="@+id/textViewhealth"
+            android:layout_width="191dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="28dp"
+            android:fontFamily="@font/poppins"
+            android:justificationMode="inter_word"
+            android:text="Spaying female pets before their first heat cycle reduces the risk of certain reproductive cancers, such as mammary gland tumors and uterine infections (pyometra). It also eliminates the risk of ovarian and uterine cancers."
+            android:textColor="#000000"
+            android:textSize="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewhealthmain" />
+
+        <ImageView
+            android:id="@+id/imageView31"
+            android:layout_width="130dp"
+            android:layout_height="123dp"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="12dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewpop"
+            app:srcCompat="@drawable/kaponhealth" />
+
+        <TextView
+            android:id="@+id/textViewhealthmain"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="28dp"
+            android:fontFamily="@font/poppins_bold"
+            android:text="Health Benefits."
+            android:textColor="#F06C21"
+            android:textSize="15dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imageView30" />
+
+        <ImageView
+            android:id="@+id/pawlogodb"
+            android:layout_width="222dp"
+            android:layout_height="71dp"
+            android:layout_marginTop="25dp"
+            android:background="@color/white"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.497"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/pawsitive_logo" />
+
+        <TextView
+            android:id="@+id/introtxt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:fontFamily="@font/poppins_bold"
+            android:text="Spaying and Neutering."
+            android:textColor="#000000"
+            android:textSize="20dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.169"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/pawlogodb" />
+
+        <TextView
+            android:id="@+id/textView3"
+            android:layout_width="340dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-1dp"
+            android:fontFamily="@font/poppins"
+            android:justificationMode="inter_word"
+            android:text="Spaying (for females) and neutering (for males) are surgical procedures that involve removing a pet's reproductive organs. There are several benefits to spaying and neutering cats and dogs:"
+            android:textColor="#000000"
+            android:textSize="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.49"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/introtxt" />
+
+        <TextView
+            android:id="@+id/textViewpopmain"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="24dp"
+            android:fontFamily="@font/poppins_bold"
+            android:text="Population Control."
+            android:textColor="#F06C21"
+            android:textSize="15dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView3" />
+
+        <TextView
+            android:id="@+id/textViewpop"
+            android:layout_width="191dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/poppins"
+            android:justificationMode="inter_word"
+            android:text="One of the primary benefits is controlling the pet population. Unwanted litters contribute to the overpopulation of stray animals, leading to issues such as overcrowded shelters and increased euthanasia rates."
+            android:textColor="#000000"
+            android:textSize="10dp"
+            app:layout_constraintEnd_toStartOf="@+id/imageView30"
+            app:layout_constraintHorizontal_bias="0.565"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewpopmain" />
+
+        <ImageView
+            android:id="@+id/imageView30"
+            android:layout_width="128dp"
+            android:layout_height="126dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginEnd="24dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView3"
+            app:srcCompat="@drawable/kaponpop" />
+
+        <ImageView
+            android:id="@+id/imageView32"
+            android:layout_width="140dp"
+            android:layout_height="135dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginEnd="28dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewhealth"
+            app:srcCompat="@drawable/kaponbehave" />
+
+        <TextView
+            android:id="@+id/textViewbehavemain"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="24dp"
+            android:fontFamily="@font/poppins_bold"
+            android:text="Behavioral Benefits."
+            android:textColor="#F06C21"
+            android:textSize="15dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imageView31" />
+
+        <TextView
+            android:id="@+id/textViewbehave"
+            android:layout_width="177dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:fontFamily="@font/poppins"
+            android:justificationMode="inter_word"
+            android:text="Spaying and neutering can lead to positive changes in behavior. Females may exhibit fewer signs of heat-related behaviors, like yowling and pacing, and males may be less prone to territorial marking, aggression, and roaming in search of a mate."
+            android:textColor="#000000"
+            android:textSize="10dp"
+            app:layout_constraintEnd_toStartOf="@+id/imageView32"
+            app:layout_constraintHorizontal_bias="0.583"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewbehavemain" />
+
+        <TextView
+            android:id="@+id/textViewlong"
+            android:layout_width="177dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="28dp"
+            android:fontFamily="@font/poppins"
+            android:justificationMode="inter_word"
+            android:text="Spayed and neutered pets often live longer, healthier lives. The reduction in the risk of certain cancers and the prevention of reproductive organ-related issues contribute to an overall improvement in their well-being."
+            android:textColor="#000000"
+            android:textSize="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewlongmain" />
+
+        <TextView
+            android:id="@+id/textViewlongmain"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="28dp"
+            android:fontFamily="@font/poppins_bold"
+            android:text="Longer, Healthier Lives."
+            android:textColor="#F06C21"
+            android:textSize="15dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imageView32" />
+
+        <ImageView
+            android:id="@+id/imageView33"
+            android:layout_width="135dp"
+            android:layout_height="132dp"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="16dp"
+            app:layout_constraintEnd_toStartOf="@+id/textViewlong"
+            app:layout_constraintHorizontal_bias="0.076"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewbehave"
+            app:srcCompat="@drawable/kaponlong" />
+
+        <ImageView
+            android:id="@+id/imageView34"
+            android:layout_width="127dp"
+            android:layout_height="124dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="24dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewlong"
+            app:srcCompat="@drawable/kaponcost" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>

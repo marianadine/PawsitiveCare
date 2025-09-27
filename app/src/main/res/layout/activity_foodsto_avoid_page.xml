@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="807dp"
+    android:background="@color/white"
+    android:fillViewport="true"
+    tools:layout_editor_absoluteX="1dp"
+    tools:layout_editor_absoluteY="1dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white"
+        tools:context=".FoodstoAvoidPage">
+
+        <ImageView
+            android:id="@+id/imageView19"
+            android:layout_width="0dp"
+            android:layout_height="1410dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="1.0"
+            app:srcCompat="@color/white" />
+
+        <ImageView
+            android:id="@+id/imageView18"
+            android:layout_width="340dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            app:layout_constraintBottom_toBottomOf="@+id/imageView19"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.528"
+            app:layout_constraintStart_toStartOf="parent"
+            app:srcCompat="@drawable/rectangle_37__1_" />
+
+        <TextView
+            android:id="@+id/textViewnuts"
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="32dp"
+            android:fontFamily="@font/poppins"
+            android:justificationMode="inter_word"
+            android:text="Macadamia nuts can cause weakness, vomiting, tremors, and hyperthermia (elevated body temperature) in dogs. In severe cases, ingestion may lead to paralysis."
+            android:textColor="#000000"
+            android:textSize="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewnutsmain" />
+
+        <TextView
+            android:id="@+id/textViewxy"
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="32dp"
+            android:fontFamily="@font/poppins"
+            android:justificationMode="inter_word"
+            android:text="Xylitol is an artificial sweetener commonly found in sugar-free gum, candies, and some peanut butter brands. Ingestion of xylitol can cause a rapid release of insulin in dogs, leading to hypoglycemia (low blood sugar), seizures, and liver failure."
+            android:textColor="#000000"
+            android:textSize="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewxymain" />
+
+        <TextView
+            android:id="@+id/textViewxymain"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="32dp"
+            android:fontFamily="@font/poppins_bold"
+            android:gravity="end"
+            android:text="Xylitol."
+            android:textColor="#294085"
+            android:textSize="15dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imageView22" />
+
+        <ImageView
+            android:id="@+id/imageView24"
+            android:layout_width="116dp"
+            android:layout_height="116dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="32dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewxy"
+            app:srcCompat="@drawable/_avocado" />
+
+        <TextView
+            android:id="@+id/textViewnutsmain"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="32dp"
+            android:fontFamily="@font/poppins_bold"
+            android:gravity="end"
+            android:text="Macadamia Nuts."
+            android:textColor="#294085"
+            android:textSize="15dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imageView24" />
+
+        <TextView
+            android:id="@+id/textViewcaff"
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="32dp"
+            android:fontFamily="@font/poppins"
+            android:justificationMode="inter_word"
+            android:text="Caffeine is found in coffee, tea, energy drinks, and certain medications. Ingestion of caffeine can cause vomiting, diarrhea, rapid heart rate, tremors, seizures, and even death in dogs and cats."
+            android:textColor="#000000"
+            android:textSize="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewcaffmain" />
+
+        <ImageView
+            android:id="@+id/imageView26"
+            android:layout_width="116dp"
+            android:layout_height="116dp"
+            android:layout_marginTop="36dp"
+            android:layout_marginEnd="32dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewnuts"
+            app:srcCompat="@drawable/_alcohol" />
+
+        <TextView
+            android:id="@+id/textViewcaffmain"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="32dp"
+            android:fontFamily="@font/poppins_bold"
+            android:gravity="end"
+            android:text="Caffeine."
+            android:textColor="#294085"
+            android:textSize="15dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imageView26" />
+
+        <TextView
+            android:id="@+id/textViewalco"
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/poppins"
+            android:justificationMode="inter_word"
+            android:text="Alcohol consumption can cause intoxication and poisoning in dogs and cats. Even small amounts of alcohol can lead to vomiting, diarrhea, coordination problems, difficulty breathing, coma, and death."
+            android:textColor="#000000"
+            android:textSize="10dp"
+            app:layout_constraintEnd_toStartOf="@+id/imageView26"
+            app:layout_constraintHorizontal_bias="0.415"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewalcomain" />
+
+        <TextView
+            android:id="@+id/textViewalcomain"
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="15dp"
+            android:fontFamily="@font/poppins_bold"
+            android:text="Alcohol."
+            android:textColor="#F06C21"
+            android:textSize="15dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imageView25" />
+
+        <ImageView
+            android:id="@+id/imageView27"
+            android:layout_width="116dp"
+            android:layout_height="116dp"
+            android:layout_marginTop="10dp"
+            app:layout_constraintEnd_toStartOf="@+id/textViewcaff"
+            app:layout_constraintHorizontal_bias="0.659"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewalco"
+            app:srcCompat="@drawable/_caffeine" />
+
+        <TextView
+            android:id="@+id/textViewavo"
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/poppins"
+            android:justificationMode="inter_word"
+            android:text="Avocado contains persin, which can be toxic to dogs and cats. Ingestion may lead to vomiting, diarrhea, and in severe cases, pancreatitis."
+            android:textColor="#000000"
+            android:textSize="10dp"
+            app:layout_constraintEnd_toStartOf="@+id/imageView24"
+            app:layout_constraintHorizontal_bias="0.415"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewavomain" />
+
+        <TextView
+            android:id="@+id/textViewavomain"
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="40dp"
+            android:fontFamily="@font/poppins_bold"
+            android:text="Avocado."
+            android:textColor="#F06C21"
+            android:textSize="15dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imageView23" />
+
+        <TextView
+            android:id="@+id/textViewonion"
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="18dp"
+            android:fontFamily="@font/poppins"
+            android:justificationMode="inter_word"
+            android:text="Onions and garlic contain compounds that can damage red blood cells in dogs and cats, leading to anemia. Even in small amounts, these ingredients can cause gastrointestinal upset and other health issues."
+            android:textColor="#000000"
+            android:textSize="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.705"
+            app:layout_constraintStart_toEndOf="@+id/imageView21"
+            app:layout_constraintTop_toBottomOf="@+id/textViewonionmain" />
+
+        <TextView
+            android:id="@+id/textViewonionmain"
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="32dp"
+            android:fontFamily="@font/poppins_bold"
+            android:gravity="end"
+            android:text="Onions and Garlic."
+            android:textColor="#294085"
+            android:textSize="15dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imageView20" />
+
+        <TextView
+            android:id="@+id/textViewgrape"
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="28dp"
+            android:fontFamily="@font/poppins"
+            android:justificationMode="inter_word"
+            android:text="Grapes and raisins can cause kidney failure in dogs and cats, even in small quantities. Symptoms may include vomiting, diarrhea, lethargy, and decreased urine production."
+            android:textColor="#000000"
+            android:textSize="10dp"
+            app:layout_constraintEnd_toStartOf="@+id/imageView22"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewgrapesmain" />
+
+        <TextView
+            android:id="@+id/textViewgrapesmain"
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="28dp"
+            android:fontFamily="@font/poppins_bold"
+            android:text="Grapes and Raisins."
+            android:textColor="#F06C21"
+            android:textSize="15dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imageView21" />
+
+        <TextView
+            android:id="@+id/textView3"
+            android:layout_width="340dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-1dp"
+            android:fontFamily="@font/poppins"
+            android:justificationMode="inter_word"
+            android:text="There are several foods that dogs and cats should avoid consuming because they can be toxic or harmful to their health. Here are some common examples:"
+            android:textColor="#000000"
+            android:textSize="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.508"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/introtxt" />
+
+        <ImageView
+            android:id="@+id/pawlogodb"
+            android:layout_width="222dp"
+            android:layout_height="71dp"
+            android:layout_marginTop="28dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.497"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/pawsitive_logo" />
+
+        <TextView
+            android:id="@+id/introtxt"
+            android:layout_width="340dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:fontFamily="@font/poppins_bold"
+            android:text="Foods to Avoid."
+            android:textColor="#000000"
+            android:textSize="20dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.547"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/pawlogodb" />
+
+        <TextView
+            android:id="@+id/textViewchocmain"
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="20dp"
+            android:fontFamily="@font/poppins_bold"
+            android:text="Chocolate."
+            android:textColor="#F06C21"
+            android:textSize="15dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView3" />
+
+        <TextView
+            android:id="@+id/textViewchoc"
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/poppins"
+            android:justificationMode="inter_word"
+            android:text="Chocolate contains theobromine and caffeine, which are toxic to dogs and cats. Consumption can lead to vomiting, diarrhea, rapid breathing, increased heart rate, seizures, and even death."
+            android:textColor="#000000"
+            android:textSize="10dp"
+            app:layout_constraintEnd_toStartOf="@+id/imageView20"
+            app:layout_constraintHorizontal_bias="0.415"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewchocmain" />
+
+        <TextView
+            android:id="@+id/textView16"
+            android:layout_width="310dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/poppins"
+            android:justificationMode="inter_word"
+            android:text="It's important for pet owners to be aware of these harmful foods and to keep them out of reach of their pets. If accidental ingestion occurs or if you sudpect your pet has consumed a toxic substance, contact your veterinarian or a pet poison helpline immediately for guidance and assistance."
+            android:textColor="#FFFFFF"
+            android:textSize="10dp"
+            app:layout_constraintBottom_toBottomOf="@+id/imageView18"
+            app:layout_constraintEnd_toEndOf="@+id/imageView18"
+            app:layout_constraintStart_toStartOf="@+id/imageView18"
+            app:layout_constraintTop_toTopOf="@+id/imageView18" />
+
+        <ImageView
+            android:id="@+id/imageView20"
+            android:layout_width="116dp"
+            android:layout_height="116dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="32dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView3"
+            app:srcCompat="@drawable/_choc" />
+
+        <ImageView
+            android:id="@+id/imageView21"
+            android:layout_width="116dp"
+            android:layout_height="116dp"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="12dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewchoc"
+            app:srcCompat="@drawable/_onions" />
+
+        <ImageView
+            android:id="@+id/imageView22"
+            android:layout_width="116dp"
+            android:layout_height="116dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="32dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewonion"
+            app:srcCompat="@drawable/_raisins" />
+
+        <ImageView
+            android:id="@+id/imageView23"
+            android:layout_width="116dp"
+            android:layout_height="116dp"
+            android:layout_marginStart="4dp"
+            android:layout_marginTop="32dp"
+            app:layout_constraintEnd_toStartOf="@+id/textViewxy"
+            app:layout_constraintHorizontal_bias="0.625"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewgrape"
+            app:srcCompat="@drawable/_xylitol" />
+
+        <ImageView
+            android:id="@+id/imageView25"
+            android:layout_width="116dp"
+            android:layout_height="116dp"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="24dp"
+            app:layout_constraintEnd_toStartOf="@+id/textViewnuts"
+            app:layout_constraintHorizontal_bias="0.1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewavo"
+            app:srcCompat="@drawable/_nuts" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>

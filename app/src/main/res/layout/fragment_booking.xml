@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="824dp"
+    android:backgroundTint="#FFFFFF"
+    tools:context=".BookingFragment">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="702dp"
+        android:background="@color/white"
+        android:fillViewport="true">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/imageView58"
+                android:layout_width="0dp"
+                android:layout_height="960dp"
+                android:src="@drawable/whitebglong_5_"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/step1"
+                android:layout_width="334dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:fontFamily="@font/poppins_bold"
+                android:justificationMode="inter_word"
+                android:text="Step 1. Provide Your Full Name"
+                android:textColor="#000000"
+                android:textSize="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/des" />
+
+            <TextView
+                android:id="@+id/step1des"
+                android:layout_width="334dp"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/poppins"
+                android:justificationMode="inter_word"
+                android:text="Input your full name exactly as it appears on your valid ID. This ensures accurate identification and smooth processing."
+                android:textColor="#000000"
+                android:textSize="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/step1" />
+
+            <TextView
+                android:id="@+id/step2des"
+                android:layout_width="334dp"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/poppins"
+                android:justificationMode="inter_word"
+                android:text="Input your Philippine phone number, starting with &quot;+63&quot;. This enables us to contact you for any updates or reminders regarding your appointment."
+                android:textColor="#000000"
+                android:textSize="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/step2" />
+
+            <TextView
+                android:id="@+id/step2"
+                android:layout_width="334dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:fontFamily="@font/poppins_bold"
+                android:justificationMode="inter_word"
+                android:text="Step 2. Enter Your Phone Number"
+                android:textColor="#000000"
+                android:textSize="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/step1des" />
+
+            <TextView
+                android:id="@+id/step3des"
+                android:layout_width="334dp"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/poppins"
+                android:justificationMode="inter_word"
+                android:text="Choose the date for your appointment from the available options. Please note that appointments are not available on weekends."
+                android:textColor="#000000"
+                android:textSize="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/step3" />
+
+            <TextView
+                android:id="@+id/step3"
+                android:layout_width="334dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:fontFamily="@font/poppins_bold"
+                android:justificationMode="inter_word"
+                android:text="Step 3. Select Your Desired Appointment Date"
+                android:textColor="#000000"
+                android:textSize="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/step2des" />
+
+            <TextView
+                android:id="@+id/step4des"
+                android:layout_width="334dp"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/poppins"
+                android:justificationMode="inter_word"
+                android:text="Select a suitable time slot for your appointment from the available options: \n    · 10:00 am - 11:00 am
+                \n    · 1:00 pm - 2:00 pm \n    · 4:00 pm - 5:00 pm \nThis ensures that you can plan your day accordingly."
+                android:textColor="#000000"
+                android:textSize="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/step4" />
+
+            <TextView
+                android:id="@+id/step4"
+                android:layout_width="334dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:fontFamily="@font/poppins_bold"
+                android:justificationMode="inter_word"
+                android:text="Step 4. Choose Your Preferred Appointment Time"
+                android:textColor="#000000"
+                android:textSize="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/step3des" />
+
+            <TextView
+                android:id="@+id/step5des"
+                android:layout_width="334dp"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/poppins"
+                android:justificationMode="inter_word"
+                android:text="Browse through our navigation bar to view the services offered. Select the service that best fits your needs."
+                android:textColor="#000000"
+                android:textSize="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/step5" />
+
+            <TextView
+                android:id="@+id/step5"
+                android:layout_width="334dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:fontFamily="@font/poppins_bold"
+                android:justificationMode="inter_word"
+                android:text="Step 5. Pick Your Desired Service"
+                android:textColor="#000000"
+                android:textSize="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/step4des" />
+
+            <TextView
+                android:id="@+id/step6des"
+                android:layout_width="334dp"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/poppins"
+                android:justificationMode="inter_word"
+                android:text="Once all details are entered correctly, click on the &quot;Book&quot; button to proceed. Review the appointment receipt carefully. If there are any necessary changes, you can click on the &quot;Edit&quot; button to make adjustments. If everything is correct, proceed to save the receipt as a PDF."
+                android:textColor="#000000"
+                android:textSize="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/step6" />
+
+            <TextView
+                android:id="@+id/step6"
+                android:layout_width="334dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:fontFamily="@font/poppins_bold"
+                android:justificationMode="inter_word"
+                android:text="Step 6. Book Your Appointment"
+                android:textColor="#000000"
+                android:textSize="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/step5des" />
+
+            <TextView
+                android:id="@+id/step7des"
+                android:layout_width="334dp"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/poppins"
+                android:justificationMode="inter_word"
+                android:text="Wait for the confirmation notification indicating that your appointment has been successfully booked. This ensures that your booking is confirmed and secured."
+                android:textColor="#000000"
+                android:textSize="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/step7" />
+
+            <TextView
+                android:id="@+id/step7"
+                android:layout_width="334dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:fontFamily="@font/poppins_bold"
+                android:justificationMode="inter_word"
+                android:text="Step 7. Await Confirmation"
+                android:textColor="#000000"
+                android:textSize="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/step6des" />
+
+            <TextView
+                android:id="@+id/step8des"
+                android:layout_width="334dp"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/poppins"
+                android:justificationMode="inter_word"
+                android:text="On the day of your appointment, ensure that you arrive on time. Present your receipt (PDF) as proof of your booking. This helps streamline the check-in process and ensures a hassle-free experience."
+                android:textColor="#000000"
+                android:textSize="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/step8" />
+
+            <TextView
+                android:id="@+id/note"
+                android:layout_width="334dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:fontFamily="@font/poppins_italic"
+                android:justificationMode="inter_word"
+                android:text="Note: The charges for actual vet appointments may vary. The fee mentioned here represents the flat rate of each service, along with a nominal booking fee of PHP 50."
+                android:textColor="#000000"
+                android:textSize="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/step8des" />
+
+            <TextView
+                android:id="@+id/step8"
+                android:layout_width="334dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:fontFamily="@font/poppins_bold"
+                android:justificationMode="inter_word"
+                android:text="Step 8. Be Prepared for Your Appointment"
+                android:textColor="#000000"
+                android:textSize="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/step7des" />
+
+            <ImageView
+                android:id="@+id/thankyou"
+                android:layout_width="190dp"
+                android:layout_height="38dp"
+                android:layout_marginStart="7dp"
+                android:layout_marginTop="10dp"
+                app:layout_constraintEnd_toStartOf="@+id/fb"
+                app:layout_constraintHorizontal_bias="0.64"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/proceedbutton"
+                app:srcCompat="@drawable/thankyou_orange" />
+
+            <Button
+                android:id="@+id/fb"
+                android:layout_width="30dp"
+                android:layout_height="36dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="12dp"
+                android:backgroundTint="#EE6B25"
+                app:icon="@drawable/facebook"
+                app:iconGravity="top"
+                app:iconTint="#FFFFFF"
+                app:layout_constraintEnd_toStartOf="@+id/ig"
+                app:layout_constraintTop_toBottomOf="@+id/proceedbutton" />
+
+            <Button
+                android:id="@+id/ig"
+                android:layout_width="30dp"
+                android:layout_height="36dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="12dp"
+                android:backgroundTint="#EE6B25"
+                app:icon="@drawable/instagram"
+                app:iconGravity="top"
+                app:iconTint="#FFFFFF"
+                app:layout_constraintEnd_toStartOf="@+id/gmail"
+                app:layout_constraintTop_toBottomOf="@+id/proceedbutton" />
+
+            <Button
+                android:id="@+id/gmail"
+                android:layout_width="30dp"
+                android:layout_height="36dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="12dp"
+                android:backgroundTint="#EE6B25"
+                app:icon="@drawable/gmail"
+                app:iconGravity="top"
+                app:iconTint="#FFFFFF"
+                app:layout_constraintEnd_toStartOf="@+id/twt"
+                app:layout_constraintTop_toBottomOf="@+id/proceedbutton" />
+
+            <Button
+                android:id="@+id/twt"
+                android:layout_width="30dp"
+                android:layout_height="36dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="20dp"
+                android:backgroundTint="#ED6B25"
+                app:icon="@drawable/twitter"
+                app:iconGravity="top"
+                app:iconTint="#FFFFFF"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/proceedbutton" />
+
+            <Button
+                android:id="@+id/proceedbutton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="#294085"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Proceed to Booking"
+                android:textColor="#FFFFFF"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.488"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/note" />
+
+            <TextView
+                android:id="@+id/osintro"
+                android:layout_width="334dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Step-by-Step Guide."
+                android:textColor="#000000"
+                android:textSize="20sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/des"
+                android:layout_width="334dp"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/poppins"
+                android:justificationMode="inter_word"
+                android:text="Booking an appointment with us is simple and straightforward. Here's a step-by-step guide to ensure a smooth booking process:  "
+                android:textColor="#000000"
+                android:textSize="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.491"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/osintro" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </ScrollView>
+</FrameLayout>

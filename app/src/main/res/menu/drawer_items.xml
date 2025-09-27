@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:icon="@drawable/homeicon"
+        android:id="@+id/navHome"
+        android:title="Home" />
+
+    <item
+        android:icon="@drawable/osicon"
+        android:id="@+id/navOurStory"
+        android:title="Our Story" />
+
+    <item
+        android:icon="@drawable/petinfoicon"
+        android:id="@+id/navPetInfo"
+        android:title="Pet Information" />
+
+    <item
+        android:icon="@drawable/offericon"
+        android:id="@+id/navOffer"
+        android:title="Offered Services" />
+
+    <item
+        android:icon="@drawable/bookingicon"
+        android:id="@+id/navBooking"
+        android:title="Appointment Booking" />
+
+</menu>

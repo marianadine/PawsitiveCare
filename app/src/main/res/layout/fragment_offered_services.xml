@@ -1,0 +1,458 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".OfferedServicesFragment">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="702dp"
+        android:background="@color/white"
+        android:fillViewport="true"
+        tools:layout_editor_absoluteX="1dp"
+        tools:layout_editor_absoluteY="1dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/white"
+            tools:context=".OfferedServicesFragment">
+
+            <ImageView
+                android:id="@+id/imageView42"
+                android:layout_width="0dp"
+                android:layout_height="1125dp"
+                android:src="@drawable/whitebglong_5_"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="1.0" />
+
+            <ImageView
+                android:id="@+id/thankyou"
+                android:layout_width="190dp"
+                android:layout_height="38dp"
+                android:layout_marginStart="9dp"
+                android:layout_marginBottom="30dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/fb"
+                app:layout_constraintHorizontal_bias="0.64"
+                app:layout_constraintStart_toStartOf="parent"
+                app:srcCompat="@drawable/thankyou_orange" />
+
+            <Button
+                android:id="@+id/fb"
+                android:layout_width="30dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="12dp"
+                android:layout_marginBottom="30dp"
+                android:backgroundTint="#EE6B25"
+                app:icon="@drawable/facebook"
+                app:iconGravity="top"
+                app:iconTint="#FFFFFF"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/ig" />
+
+            <Button
+                android:id="@+id/ig"
+                android:layout_width="30dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="12dp"
+                android:layout_marginBottom="30dp"
+                android:backgroundTint="#EE6B25"
+                app:icon="@drawable/instagram"
+                app:iconGravity="top"
+                app:iconTint="#FFFFFF"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/gmail" />
+
+            <Button
+                android:id="@+id/gmail"
+                android:layout_width="30dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="12dp"
+                android:layout_marginBottom="30dp"
+                android:backgroundTint="#EE6B25"
+                app:icon="@drawable/gmail"
+                app:iconGravity="top"
+                app:iconTint="#FFFFFF"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/twt" />
+
+            <Button
+                android:id="@+id/twt"
+                android:layout_width="30dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginBottom="30dp"
+                android:backgroundTint="#ED6B25"
+                app:icon="@drawable/twitter"
+                app:iconGravity="top"
+                app:iconTint="#FFFFFF"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <TextView
+                android:id="@+id/osintro"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Offered Services."
+                android:textColor="#000000"
+                android:textSize="20sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.113"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/step1"
+                android:layout_width="337dp"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/poppins"
+                android:justificationMode="inter_word"
+                android:text="Explore a comprehensive range of veterinary services at our clinic, tailored to meet the diverse needs of your beloved pets, ensuring optimal health and well-being."
+                android:textColor="#000000"
+                android:textSize="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.446"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/osintro" />
+
+            <ImageView
+                android:id="@+id/imageView43"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="36dp"
+                android:src="@drawable/rectangle_53"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/step1" />
+
+            <ImageView
+                android:id="@+id/imageView44"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/rectangle_51"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/imageView45"
+                app:srcCompat="@drawable/rectangle_52" />
+
+            <ImageView
+                android:id="@+id/imageView45"
+                android:layout_width="82dp"
+                android:layout_height="120dp"
+                android:layout_marginStart="28dp"
+                android:layout_marginTop="20dp"
+                android:src="@drawable/catt"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/step1" />
+
+            <ImageView
+                android:id="@+id/imageView47"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="36dp"
+                android:src="@drawable/rectangle_45"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/imageView43" />
+
+            <ImageView
+                android:id="@+id/imageView48"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="36dp"
+                android:src="@drawable/rectangle_52__1_"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/imageView44" />
+
+            <ImageView
+                android:id="@+id/imageView49"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="36dp"
+                android:src="@drawable/rectangle_50"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/imageView47" />
+
+            <ImageView
+                android:id="@+id/imageView50"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="36dp"
+                android:src="@drawable/rectangle_48"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/imageView48" />
+
+            <ImageView
+                android:id="@+id/imageView51"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="36dp"
+                android:src="@drawable/rectangle_53"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/imageView49"
+                app:srcCompat="@drawable/rectangle_45__1_" />
+
+            <ImageView
+                android:id="@+id/imageView52"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="36dp"
+                android:src="@drawable/rectangle_51"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/imageView50" />
+
+            <ImageView
+                android:id="@+id/imageView53"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="36dp"
+                android:src="@drawable/rectangle_50"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/imageView51" />
+
+            <TextView
+                android:id="@+id/textView18"
+                android:layout_width="127dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="40dp"
+                android:fontFamily="@font/poppins"
+                android:text="Bathing, brushing, and nail trimming to maintain their hygiene."
+                android:textColor="#000000"
+                android:textSize="8dp"
+                app:layout_constraintStart_toStartOf="@+id/imageView43"
+                app:layout_constraintTop_toBottomOf="@+id/textView17" />
+
+            <TextView
+                android:id="@+id/textView17"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="40dp"
+                android:layout_marginTop="44dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Grooming"
+                android:textColor="#000000"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="@+id/imageView43"
+                app:layout_constraintTop_toTopOf="@+id/imageView43" />
+
+            <TextView
+                android:id="@+id/textView20"
+                android:layout_width="127dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="45dp"
+                android:fontFamily="@font/poppins"
+                android:text="Utilizing technologies like X-rays or ultrasounds for thorough health assessments."
+                android:textColor="#000000"
+                android:textSize="8dp"
+                app:layout_constraintEnd_toEndOf="@+id/imageView44"
+                app:layout_constraintTop_toBottomOf="@+id/textView19" />
+
+            <TextView
+                android:id="@+id/textView19"
+                android:layout_width="127dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="52dp"
+                android:layout_marginEnd="45dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="X-ray/Ultrasound"
+                android:textColor="#000000"
+                android:textSize="12dp"
+                app:layout_constraintEnd_toEndOf="@+id/imageView44"
+                app:layout_constraintTop_toTopOf="@+id/imageView44" />
+
+            <TextView
+                android:id="@+id/textView22"
+                android:layout_width="127dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="40dp"
+                android:layout_marginTop="40dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Spaying/Neutering Services"
+                android:textColor="#000000"
+                android:textSize="12dp"
+                app:layout_constraintStart_toStartOf="@+id/imageView47"
+                app:layout_constraintTop_toTopOf="@+id/imageView47" />
+
+            <TextView
+                android:id="@+id/textView23"
+                android:layout_width="127dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="40dp"
+                android:fontFamily="@font/poppins"
+                android:text="Responsible reproductive care to control pet populations."
+                android:textColor="#000000"
+                android:textSize="8dp"
+                app:layout_constraintStart_toStartOf="@+id/imageView47"
+                app:layout_constraintTop_toBottomOf="@+id/textView22" />
+
+            <TextView
+                android:id="@+id/textView25"
+                android:layout_width="127dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="52dp"
+                android:fontFamily="@font/poppins"
+                android:text="Administering medications to prevent fleas, ticks, and worms."
+                android:textColor="#000000"
+                android:textSize="8dp"
+                app:layout_constraintEnd_toEndOf="@+id/imageView48"
+                app:layout_constraintTop_toBottomOf="@+id/textView24" />
+
+            <TextView
+                android:id="@+id/textView24"
+                android:layout_width="127dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="50dp"
+                android:layout_marginEnd="52dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Parasite Prevention"
+                android:textColor="#000000"
+                android:textSize="12dp"
+                app:layout_constraintEnd_toEndOf="@+id/imageView48"
+                app:layout_constraintTop_toTopOf="@+id/imageView48" />
+
+            <TextView
+                android:id="@+id/textView27"
+                android:layout_width="127dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="40dp"
+                android:fontFamily="@font/poppins"
+                android:text="Focuses on the restoration and preservation of heath by removing communication barriers and restoring normal function."
+                android:textColor="#000000"
+                android:textSize="8dp"
+                app:layout_constraintStart_toStartOf="@+id/imageView49"
+                app:layout_constraintTop_toBottomOf="@+id/textView26" />
+
+            <TextView
+                android:id="@+id/textView26"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="40dp"
+                android:layout_marginTop="40dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Animal Chiropractic"
+                android:textColor="#000000"
+                android:textSize="12dp"
+                app:layout_constraintStart_toStartOf="@+id/imageView49"
+                app:layout_constraintTop_toTopOf="@+id/imageView49" />
+
+            <TextView
+                android:id="@+id/textView30"
+                android:layout_width="127dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="52dp"
+                android:fontFamily="@font/poppins"
+                android:text="One-on-one consultations to assess a pet's dietary needs and create a customized nutrition plan."
+                android:textColor="#000000"
+                android:textSize="8dp"
+                app:layout_constraintEnd_toEndOf="@+id/imageView50"
+                app:layout_constraintTop_toBottomOf="@+id/textView29" />
+
+            <TextView
+                android:id="@+id/textView29"
+                android:layout_width="127dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                android:layout_marginEnd="52dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Nutritional Counseling Session"
+                android:textColor="#000000"
+                android:textSize="12dp"
+                app:layout_constraintEnd_toEndOf="@+id/imageView50"
+                app:layout_constraintTop_toTopOf="@+id/imageView50" />
+
+            <TextView
+                android:id="@+id/textView31"
+                android:layout_width="127dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="40dp"
+                android:layout_marginTop="36dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Dental Care Services"
+                android:textColor="#000000"
+                android:textSize="12dp"
+                app:layout_constraintStart_toStartOf="@+id/imageView51"
+                app:layout_constraintTop_toTopOf="@+id/imageView51" />
+
+            <TextView
+                android:id="@+id/textView32"
+                android:layout_width="127dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="40dp"
+                android:fontFamily="@font/poppins"
+                android:text="Dental cleanings and preventive care for optimal oral health."
+                android:textColor="#000000"
+                android:textSize="8dp"
+                app:layout_constraintStart_toStartOf="@+id/imageView51"
+                app:layout_constraintTop_toBottomOf="@+id/textView31" />
+
+            <TextView
+                android:id="@+id/textView33"
+                android:layout_width="127dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="36dp"
+                android:layout_marginEnd="48dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Therapeutic Massage Services"
+                android:textColor="#000000"
+                android:textSize="12dp"
+                app:layout_constraintEnd_toEndOf="@+id/imageView52"
+                app:layout_constraintTop_toTopOf="@+id/imageView52" />
+
+            <TextView
+                android:id="@+id/textView34"
+                android:layout_width="127dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="48dp"
+                android:fontFamily="@font/poppins"
+                android:text="Offering massages to promote relaxation and reduce anxiety in pets."
+                android:textColor="#000000"
+                android:textSize="8dp"
+                app:layout_constraintEnd_toEndOf="@+id/imageView52"
+                app:layout_constraintTop_toBottomOf="@+id/textView33" />
+
+            <TextView
+                android:id="@+id/textView36"
+                android:layout_width="127dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="40dp"
+                android:fontFamily="@font/poppins"
+                android:text="Conducting allergy tests to identify specific allergens and creating a tailored treatment plan."
+                android:textColor="#000000"
+                android:textSize="8dp"
+                app:layout_constraintStart_toStartOf="@+id/imageView53"
+                app:layout_constraintTop_toBottomOf="@+id/textView35" />
+
+            <TextView
+                android:id="@+id/textView35"
+                android:layout_width="127dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="40dp"
+                android:layout_marginTop="32dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Allergy Testing Process"
+                android:textColor="#000000"
+                android:textSize="12dp"
+                app:layout_constraintStart_toStartOf="@+id/imageView53"
+                app:layout_constraintTop_toTopOf="@+id/imageView53" />
+
+            <ImageView
+                android:id="@+id/imageView54"
+                android:layout_width="82dp"
+                android:layout_height="115dp"
+                android:layout_marginStart="44dp"
+                android:layout_marginBottom="-4dp"
+                android:src="@drawable/dogg"
+                app:layout_constraintBottom_toTopOf="@+id/thankyou"
+                app:layout_constraintStart_toStartOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </ScrollView>
+
+</FrameLayout>
